@@ -1,0 +1,8 @@
+.kutu{
+    background-color: white;
+    transition: all 1s ease-in-out;
+}
+.kutu:hover{
+    background-color:orange;
+    transition: all 1s ease-in-out;
+}
